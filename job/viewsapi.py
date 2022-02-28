@@ -86,3 +86,8 @@ def Apply_detail_func_api(request,id):
     Apply_detail = apply.objects.get(id=id)
     data = ApplySerializer(Apply_detail).data
     return Response({'data':data})
+
+#ُEnd Fuction Based Views Api
+
+
+
